@@ -1,0 +1,19 @@
+# ENGR-126 Project 7 - Air Mouse
+# Use Python 3.11 (3.9 - 3.12 work). Python 3.13+ will NOT work with this MediaPipe.
+#
+# Install with:   python -m pip install -r requirements.txt
+
+# Hand tracking. Pinned on purpose: releases from 0.10.31 onward removed the
+# mp.solutions.hands API this program uses.
+mediapipe==0.10.21
+
+# Mouse control (move, click, double-click, drag, scroll).
+pyautogui==0.9.54
+
+# MediaPipe 0.10.21 needs NumPy 1.x (not 2.x).
+numpy<2
+
+# OpenCV (the "cv2" module). MediaPipe installs this exact package itself;
+# "contrib" is normal OpenCV plus extras. Versions 4.12+ need NumPy 2, so stay below.
+# Do NOT also install opencv-python - two copies of cv2 can clash.
+opencv-contrib-python<4.12
