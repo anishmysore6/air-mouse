@@ -1,4 +1,4 @@
-# The Air Mouse — turning your hand into a mouse
+# The Air Mouse — turning your hand into a mouse 🖱️
 
 ENGR-126 · Vibe Coding with AI · VCU College of Engineering · Project 7
 
